@@ -1,0 +1,39 @@
+{
+	"name": "obsidian-any-file",
+	"version": "0.1.0",
+	"description": "Obsidian plugin: open extensionless and other text files inside Obsidian",
+	"main": "main.js",
+	"scripts": {
+		"dev": "node scripts/build.mjs",
+		"build": "tsc --noEmit && node scripts/build.mjs production",
+		"lint": "eslint .",
+		"format": "prettier --write src scripts \"*.{json,mjs,css}\" README.md",
+		"format:check": "prettier --check src scripts \"*.{json,mjs,css}\" README.md",
+		"verify": "npm run format:check && npm run lint && npm run build"
+	},
+	"license": "MIT",
+	"devDependencies": {
+		"@codemirror/commands": "^6.11.2",
+		"@codemirror/language": "^6.13.1",
+		"@codemirror/legacy-modes": "^6.5.5",
+		"@codemirror/search": "^6.7.3",
+		"@codemirror/state": "^6.7.6",
+		"@codemirror/view": "^6.43.13",
+		"@lezer/highlight": "^1.2.5",
+		"@types/node": "^26.6.12",
+		"esbuild": "^0.28.2",
+		"eslint": "^9.39.5",
+		"eslint-plugin-obsidianmd": "^0.6.0",
+		"monkey-around": "^3.0.0",
+		"obsidian": "^1.16.0",
+		"prettier": "^3.10.3",
+		"typescript": "^5.9.3",
+		"typescript-eslint": "^8.76.0"
+	},
+	"prettier": {
+		"useTabs": true,
+		"tabWidth": 4,
+		"printWidth": 110,
+		"trailingComma": "all"
+	}
+}

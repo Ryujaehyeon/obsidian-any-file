@@ -1,0 +1,10 @@
+{
+	"id": "any-file",
+	"name": "Any File",
+	"version": "0.1.0",
+	"minAppVersion": "1.13.0",
+	"description": "Open files without an extension (LICENSE, Makefile) and other text files (.rst, .log, .sh …) in a code editor instead of an external app.",
+	"author": "Ryujaehyeon",
+	"authorUrl": "https://github.com/Ryujaehyeon",
+	"isDesktopOnly": false
+}

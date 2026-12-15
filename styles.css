@@ -1,0 +1,191 @@
+.af-view {
+	padding: 0 !important;
+	overflow: hidden;
+}
+.af-view .cm-editor {
+	height: 100%;
+	font-family: var(--font-monospace);
+	font-size: var(--font-text-size);
+	background-color: var(--background-primary);
+	color: var(--text-normal);
+}
+.af-view .cm-editor.cm-focused {
+	outline: none;
+}
+.af-view .cm-scroller {
+	padding: var(--size-4-4) 0;
+}
+.af-view .cm-content {
+	caret-color: var(--text-normal);
+}
+.af-view .cm-gutters {
+	background-color: var(--background-primary);
+	color: var(--text-faint);
+	border-right: 1px solid var(--background-modifier-border);
+}
+.af-view .cm-activeLine,
+.af-view .cm-activeLineGutter {
+	background-color: var(--background-secondary-alt);
+}
+.af-view .cm-selectionBackground,
+.af-view .cm-editor.cm-focused .cm-selectionBackground {
+	background-color: var(--text-selection) !important;
+}
+.af-view .cm-searchMatch {
+	background-color: var(--text-highlight-bg);
+}
+.af-view .cm-panels {
+	background-color: var(--background-secondary);
+	color: var(--text-normal);
+	border-color: var(--background-modifier-border);
+}
+.af-ok {
+	color: var(--text-success);
+}
+.af-warn {
+	color: var(--text-warning);
+}
+.af-preview {
+	height: 100%;
+	overflow-y: auto;
+}
+.af-reading {
+	padding: var(--file-margins);
+}
+.af-editor-wrap {
+	height: 100%;
+}
+
+/* ---- reStructuredText live preview ---- */
+.af-view .cm-editor.af-live {
+	font-family: var(--font-text);
+	font-size: var(--font-text-size);
+	line-height: var(--line-height-normal);
+}
+.af-view .af-live .cm-scroller {
+	font-family: var(--font-text);
+}
+.af-view .af-live .cm-content {
+	max-width: var(--file-line-width);
+	margin: 0 auto;
+	padding: 0 var(--file-margins);
+}
+.af-view .af-live .cm-activeLine {
+	background-color: transparent;
+}
+.af-live .af-title {
+	font-family: var(--h1-font, var(--font-text));
+	font-weight: var(--h1-weight, 700);
+	color: var(--h1-color, var(--text-normal));
+	padding-top: 0.6em;
+}
+.af-live .af-h1 {
+	font-size: var(--h1-size);
+}
+.af-live .af-h2 {
+	font-size: var(--h2-size);
+	font-weight: var(--h2-weight, 700);
+	color: var(--h2-color, var(--text-normal));
+}
+.af-live .af-h3 {
+	font-size: var(--h3-size);
+	font-weight: var(--h3-weight, 700);
+	color: var(--h3-color, var(--text-normal));
+}
+.af-live .af-h4 {
+	font-size: var(--h4-size);
+	font-weight: var(--h4-weight, 700);
+}
+.af-live .af-h5 {
+	font-size: var(--h5-size);
+	font-weight: var(--h5-weight, 700);
+}
+.af-live .af-h6 {
+	font-size: var(--h6-size);
+	font-weight: var(--h6-weight, 700);
+}
+.af-live .af-adornment:not(.af-raw) {
+	font-size: 0;
+	line-height: 0;
+	height: 0.4em;
+	color: transparent;
+}
+.af-live .af-adornment.af-raw,
+.af-live .af-meta-line {
+	color: var(--text-faint);
+	font-family: var(--font-monospace);
+	font-size: var(--code-size);
+}
+.af-live .af-transition {
+	color: transparent;
+	background: linear-gradient(var(--hr-color), var(--hr-color)) center / 100% var(--hr-thickness, 2px)
+		no-repeat;
+}
+.af-live .af-transition.af-raw-line {
+	color: var(--text-faint);
+	background: none;
+}
+.af-live .af-strong {
+	font-weight: var(--bold-weight, 700);
+}
+.af-live .af-em {
+	font-style: italic;
+}
+.af-live .af-code {
+	font-family: var(--font-monospace);
+	font-size: var(--code-size);
+	background-color: var(--code-background);
+	color: var(--code-normal);
+	border-radius: var(--code-radius);
+	padding: 0.1em 0.25em;
+}
+.af-live .af-link {
+	color: var(--link-external-color, var(--text-accent));
+	text-decoration: var(--link-decoration, underline);
+	cursor: var(--cursor-link, pointer);
+}
+.af-live .af-bullet {
+	color: var(--list-marker-color, var(--text-muted));
+}
+.af-live .af-codeblock {
+	font-family: var(--font-monospace);
+	font-size: var(--code-size);
+	background-color: var(--code-background);
+	padding-left: var(--size-4-4);
+}
+.af-live .af-codeblock-first {
+	border-top-left-radius: var(--code-radius);
+	border-top-right-radius: var(--code-radius);
+	padding-top: 0.4em;
+}
+.af-live .af-codeblock-last {
+	border-bottom-left-radius: var(--code-radius);
+	border-bottom-right-radius: var(--code-radius);
+	padding-bottom: 0.4em;
+}
+.af-live .af-callout-line {
+	background-color: color-mix(in srgb, var(--af-callout) 10%, transparent);
+	border-left: 3px solid var(--af-callout);
+	padding-left: var(--size-4-3);
+}
+.af-live .af-callout-first {
+	padding-top: 0.3em;
+	border-top-right-radius: var(--callout-radius, 4px);
+}
+.af-live .af-callout-last {
+	padding-bottom: 0.3em;
+	border-bottom-right-radius: var(--callout-radius, 4px);
+}
+.af-live .af-directive-name {
+	color: var(--af-callout);
+	font-weight: var(--callout-title-weight, 600);
+	text-transform: capitalize;
+}
+.af-live .af-code-head {
+	color: var(--text-faint);
+	font-size: var(--font-smallest);
+}
+.af-live .af-subst {
+	color: var(--text-muted);
+	font-style: italic;
+}
